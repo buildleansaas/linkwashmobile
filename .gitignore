@@ -1,0 +1,9 @@
+node_modules/
+.gradle/
+build/
+*.iml
+.idea/
+.DS_Store
+xcuserdata/
+DerivedData/
+local.properties

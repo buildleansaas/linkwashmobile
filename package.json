@@ -1,0 +1,10 @@
+{
+  "name": "linkwashmobile",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Strips tracking params from links on iPhone and Android. Shared rules and docs.",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test 'test/*.test.js'"
+  }
+}
